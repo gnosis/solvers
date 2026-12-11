@@ -176,7 +176,6 @@ impl Chain {
             eth::ChainId::Bnb
             | eth::ChainId::Goerli
             | eth::ChainId::Ink
-            | eth::ChainId::Linea
             | eth::ChainId::Robinhood => Err(Error::UnsupportedChainId(chain_id)),
         }
     }
